@@ -1,0 +1,12 @@
+{
+  "id": "SpireLegacy",
+  "name": "Legado do Pináculo",
+  "author": "SpireLegacy",
+  "description": "Progressão permanente: o ouro que sobra das partidas compra energia e cartas. Monte até 3 decks por personagem e escolha uma carta misteriosa ao fim de cada partida.",
+  "version": "0.22.0",
+  "min_game_version": "0.107.1",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": true
+}

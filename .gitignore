@@ -1,0 +1,10 @@
+# Resultado da compilacao
+*.dll
+*.novo
+bin/
+obj/
+# Geracao da arte
+__pycache__/
+art/vila/r/
+art/vila/t/
+art/vila/kuw
