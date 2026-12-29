@@ -47,6 +47,11 @@ GAME="/caminho/para/Slay the Spire 2" ./build.sh
 O repositório é público para leitura. Sugestões podem ser enviadas por *pull request*, a
 partir de um *fork*; só entram no projeto depois de aprovadas pelo dono do repositório.
 
+## Licença
+
+O código e as artes deste repositório estão sob a [licença MIT](LICENSE). Ela não se aplica
+ao Slay the Spire 2 nem a qualquer conteúdo do jogo.
+
 ## Aviso
 
 Projeto de fã, sem vínculo com a Mega Crit. Slay the Spire 2 pertence aos seus autores.
