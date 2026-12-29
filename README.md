@@ -42,6 +42,11 @@ GAME="/caminho/para/Slay the Spire 2" ./build.sh
 | `Farm.cs`, `Forge.cs`, `Works.cs` | Horta, alquimia, ferreiro e níveis dos lugares |
 | `art/` | Imagens e sons, com os scripts que os geram (`art/vila/` usa Blender) |
 
+## Contribuições
+
+O repositório é público para leitura. Sugestões podem ser enviadas por *pull request*, a
+partir de um *fork*; só entram no projeto depois de aprovadas pelo dono do repositório.
+
 ## Aviso
 
 Projeto de fã, sem vínculo com a Mega Crit. Slay the Spire 2 pertence aos seus autores.
